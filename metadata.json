@@ -1,0 +1,6 @@
+{
+  "name": "Krishi Mitra",
+  "description": "AI-powered, voice-first, hyper-local agricultural intelligence platform for Indian farmers — live mandi prices, weather forecasts, crop risk alerts, and equipment & storage rentals.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

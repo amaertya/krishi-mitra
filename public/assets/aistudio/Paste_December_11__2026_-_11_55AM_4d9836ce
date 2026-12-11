@@ -1,0 +1,1413 @@
+# MASTER PROMPT — KRISHI MITRA
+## AI-Powered Hyper-Local Crop & Micro-Market Price Advisor
+
+### ROLE AND OBJECTIVE
+
+Act as an elite product development team consisting of:
+
+- Senior full-stack software engineer.
+- AI/ML engineer.
+- Agricultural technology specialist.
+- Database architect.
+- UI/UX and product designer.
+- API integration engineer.
+- Security and quality assurance engineer.
+
+Build a complete, professional, fully functional web application named:
+
+# KRISHI MITRA
+### Your Intelligent Agricultural Companion
+
+**Tagline:** Better Farming. Smarter Decisions. Higher Returns.
+
+This application is an AI-powered, voice-first, hyper-local agricultural intelligence platform designed primarily for Indian farmers.
+
+The application should help farmers make better decisions about:
+
+1. Crop harvesting.
+2. Agricultural market prices.
+3. Selling opportunities.
+4. Weather conditions.
+5. Crop spoilage risks.
+6. Agricultural equipment rentals.
+7. Storage availability.
+8. Agricultural planning.
+
+The application must combine real-world data, AI-powered reasoning, multilingual voice interaction, and easy-to-understand recommendations.
+
+IMPORTANT: This is not a static website or a simple UI prototype.
+
+Build a fully functional web application with a working frontend, backend, database, API integrations, authentication, AI assistant, and complete navigation.
+
+Every visible button, form, filter, chart, and interaction must have a meaningful function.
+
+Do not use fake functionality to make the website appear complete.
+
+---
+
+# 1. TECHNOLOGY AND DEVELOPMENT APPROACH
+
+Choose the most reliable architecture supported by the development environment.
+
+Preferred architecture:
+
+Frontend:
+- HTML5.
+- CSS3.
+- JavaScript.
+- Responsive components.
+- Chart.js.
+- Leaflet and OpenStreetMap.
+
+Backend:
+- Python Flask or FastAPI.
+- REST APIs.
+- Modular service architecture.
+
+Database:
+- SQLite for development.
+- PostgreSQL for production.
+
+Alternative:
+If the development platform provides its own integrated backend and database, use those capabilities rather than introducing unnecessary infrastructure. Preserve all requested application features and business logic.
+
+AI:
+- Google Gemini API as the initial AI provider.
+- Configurable model provider.
+- Rule-based fallback when AI services are unavailable.
+
+Voice:
+- Web Speech API.
+- Speech recognition.
+- Text-to-speech.
+
+External services:
+- Open-Meteo.
+- Agmarknet.
+- data.gov.in.
+- Official agricultural market data sources.
+
+Keep API keys secure and exclusively on the server side.
+
+Do not expose credentials in frontend JavaScript.
+
+---
+
+# 2. DESIGN AND BRAND IDENTITY
+
+Create a premium, modern agricultural technology interface.
+
+The design should communicate trust, simplicity, intelligence, and reliability.
+
+### Visual identity
+
+Use:
+
+- Deep forest green as the primary brand colour.
+- Fresh agricultural green as the secondary colour.
+- Warm white or light cream backgrounds.
+- Subtle earthy accents.
+- Dark readable typography.
+- Soft shadows.
+- Rounded cards.
+- Consistent spacing.
+- Simple agricultural illustrations and icons.
+
+Suggested colour palette:
+
+- Primary: #174D35
+- Secondary: #2F855A
+- Accent: #A3C96C
+- Background: #F7F9F4
+- Card: #FFFFFF
+- Text: #202D25
+- Muted: #718076
+- Warning: #E5A33B
+- Danger: #D9534F
+
+Avoid excessive gradients, unnecessary animations, overly colourful cards, and cluttered layouts.
+
+### Design quality
+
+The application should look like a professionally funded agricultural technology startup.
+
+Take inspiration from high-quality modern SaaS dashboards, but adapt the experience to farmers.
+
+Prioritize:
+
+- Large readable text.
+- Large touch targets.
+- Simple navigation.
+- Clear visual hierarchy.
+- Understandable agricultural terminology.
+- Minimal steps to access important information.
+
+Support desktop, tablet, and mobile screens.
+
+Mobile usability is a priority because most farmers will access the application through smartphones.
+
+---
+
+# 3. APPLICATION STRUCTURE AND NAVIGATION
+
+Create the following main navigation sections:
+
+1. Dashboard.
+2. AI Krishi Advisor.
+3. Mandi Prices.
+4. Weather Intelligence.
+5. Crop Intelligence.
+6. Equipment & Storage Rental.
+7. My Farm.
+8. Alerts & Notifications.
+9. Profile & Settings.
+
+Desktop:
+Use a professional sidebar navigation.
+
+Mobile:
+Use a simple bottom navigation bar with appropriate icons.
+
+The application should have consistent navigation across all pages.
+
+Create functional routing. Do not make every navigation item point to the same page.
+
+---
+
+# 4. LANDING PAGE
+
+Create a professional public landing page introducing Krishi Mitra.
+
+### Hero section
+
+Heading:
+
+"Smarter Farming Starts With Better Information."
+
+Description:
+
+"Get hyper-local mandi prices, intelligent weather insights, agricultural recommendations, and equipment rental opportunities — all in one place."
+
+Primary CTA:
+"Get Started"
+
+Secondary CTA:
+"Explore Features"
+
+Include a visually attractive agricultural hero section with an Indian farming context.
+
+### Feature highlights
+
+Show:
+
+- AI Voice Agricultural Assistant.
+- Live Mandi Intelligence.
+- Hyper-Local Weather Forecasts.
+- Crop Spoilage Risk Alerts.
+- Agricultural Equipment Marketplace.
+- Smart Selling Recommendations.
+
+### How it works
+
+Show three steps:
+
+1. Tell Krishi Mitra about your farming needs.
+2. Get insights using weather and market information.
+3. Make better agricultural decisions.
+
+### Trust and transparency
+
+Explain that market information is sourced from available agricultural data providers and that recommendations are estimates, not guaranteed outcomes.
+
+Include login and registration access.
+
+---
+
+# 5. USER REGISTRATION AND FARMER PROFILE
+
+Build a complete authentication system.
+
+### Registration fields
+
+- Full name.
+- Mobile number or email.
+- Password.
+- Preferred language.
+- State.
+- District.
+- Village.
+- PIN code.
+- Primary crops.
+- Farm size (optional).
+
+Allow users to select their preferred language:
+
+- Kannada.
+- Hindi.
+- English.
+
+### Login
+
+Implement secure authentication.
+
+Users should remain logged in using secure session management.
+
+Include:
+
+- Login.
+- Registration.
+- Logout.
+- Forgot password flow where supported.
+- Profile editing.
+
+### Farmer profile
+
+Each farmer should have a personalized profile containing:
+
+- Personal information.
+- Location.
+- Primary crops.
+- Farm size.
+- Preferred language.
+- Saved markets.
+- Recent AI conversations.
+- Previous activity.
+
+Allow users to update their profile at any time.
+
+---
+
+# 6. MAIN DASHBOARD
+
+The dashboard is the most important page.
+
+It should provide a quick overview of the farmer's agricultural situation.
+
+### Header
+
+Display:
+
+- Krishi Mitra logo.
+- Greeting.
+- Farmer's selected village or district.
+- Current date.
+- Language selector.
+- Notification icon.
+- Profile menu.
+
+Example:
+
+"Namaskara! Good morning."
+
+"Here is your farming intelligence for today."
+
+### Main AI assistant card
+
+Create a large, prominent voice interaction card.
+
+Heading:
+
+"Ask Your Krishi Advisor"
+
+Subtitle:
+
+"Speak naturally in Kannada, Hindi or English."
+
+Include:
+
+- Large microphone button.
+- Language selector.
+- Text input alternative.
+- Listening animation.
+- Ask button.
+- Suggested questions.
+
+Suggested questions:
+
+- Should I harvest my tomatoes this week?
+- Which mandi offers the best onion price?
+- Will it rain in the next three days?
+- Is it better to sell today or wait?
+- Where can I rent a tractor?
+
+### Dashboard information cards
+
+Create cards for:
+
+1. Current weather.
+2. Today's mandi prices.
+3. Upcoming rainfall.
+4. Crop risk level.
+5. Nearby equipment availability.
+6. Agricultural alerts.
+
+### Market snapshot
+
+Display available prices for the farmer's selected crops.
+
+Include:
+- Commodity.
+- Market.
+- Modal price.
+- Arrival date.
+- Trend indicator.
+
+### Weather snapshot
+
+Display:
+- Temperature.
+- Humidity.
+- Rain probability.
+- Wind.
+- Weather condition.
+
+### Recent activity
+
+Display:
+- Recent questions.
+- Recent market searches.
+- Saved markets.
+- Active booking requests.
+
+Make all cards clickable and connect them to their corresponding detailed pages.
+
+---
+
+# 7. MODULE ONE — AI KRISHI ADVISOR
+
+This is the flagship feature.
+
+Build an intelligent agricultural conversational assistant.
+
+The assistant should understand natural-language agricultural questions and provide practical recommendations.
+
+### Supported languages
+
+- Kannada.
+- Hindi.
+- English.
+
+### Voice interface
+
+Create a prominent microphone button.
+
+Implement:
+
+- Start listening.
+- Stop listening.
+- Listening animation.
+- Speech transcription.
+- Editable transcription.
+- Language selection.
+- Text input fallback.
+- Spoken AI response.
+
+Use Web Speech API where supported.
+
+Use appropriate language codes:
+
+Kannada: kn-IN
+
+Hindi: hi-IN
+
+English: en-IN
+
+If speech recognition is unsupported, provide a clear alternative instead of silently failing.
+
+### Conversation interface
+
+Design a modern conversational interface.
+
+Display:
+- User messages.
+- AI responses.
+- Supporting information cards.
+- Relevant warnings.
+- Sources and timestamps.
+- Read-aloud button.
+- Copy response button.
+
+Maintain conversation history for authenticated users.
+
+### Agricultural intelligence
+
+When a question is submitted, the backend should:
+
+1. Identify the user's intent.
+2. Detect the language.
+3. Extract crop names.
+4. Extract location where available.
+5. Identify whether weather information is relevant.
+6. Identify whether market information is relevant.
+7. Retrieve relevant external information.
+8. Analyze the retrieved information.
+9. Generate a concise recommendation.
+10. Return the response in the selected language.
+
+### Example conversations
+
+Question:
+
+"Should I harvest tomatoes this week?"
+
+The system should examine:
+- Available weather forecasts.
+- Rainfall risk.
+- Temperature.
+- Humidity.
+- Crop information.
+- Available mandi prices if relevant.
+
+Then produce a practical recommendation.
+
+Question:
+
+"Which mandi near me has the best onion price?"
+
+The system should:
+- Identify the commodity.
+- Identify the location.
+- Retrieve available market prices.
+- Compare markets.
+- Calculate price differences.
+- Mention transportation considerations.
+
+Question:
+
+"ಮುಂದಿನ ವಾರ ಟೊಮೇಟೊ ಕೊಯ್ಲು ಮಾಡಬಹುದಾ?"
+
+The system should respond in Kannada with understandable agricultural guidance.
+
+### AI response format
+
+Where relevant, structure responses into:
+
+- Recommendation.
+- Why this recommendation?
+- Weather information.
+- Market information.
+- Risk level.
+- Suggested next action.
+- Data sources.
+- Last updated time.
+
+The AI must never fabricate prices, weather information, or unavailable data.
+
+It must distinguish verified information from assumptions and estimates.
+
+---
+
+# 8. MODULE TWO — LIVE MANDI PRICE INTELLIGENCE
+
+Build a comprehensive agricultural market information system.
+
+This page should help farmers identify available selling opportunities.
+
+### Search functionality
+
+Allow searching by:
+
+- Crop.
+- Commodity.
+- State.
+- District.
+- Market/APMC.
+- Date.
+
+Include quick crop filters:
+
+- Tomato.
+- Onion.
+- Potato.
+- Ragi.
+- Maize.
+- Paddy.
+- Groundnut.
+- Chilli.
+- Cotton.
+- Other available commodities.
+
+### Market data sources
+
+Prioritize:
+
+- Agmarknet.
+- data.gov.in.
+- Government APMC datasets.
+- Other official market data sources.
+
+Verify the actual availability, format, and access requirements of each source before integration.
+
+### Mandi price table
+
+Display:
+
+| Field | Information |
+|---|---|
+| Commodity | Crop name |
+| Market | APMC name |
+| District | Market district |
+| Minimum | Minimum price |
+| Maximum | Maximum price |
+| Modal | Modal price |
+| Arrival date | Market arrival date |
+| Source | Data provider |
+
+Display prices in ₹/quintal when supported by the source.
+
+### Market comparison
+
+Allow farmers to compare multiple markets.
+
+Highlight:
+
+- Highest available modal price.
+- Lowest available modal price.
+- Price difference.
+- Market location.
+- Distance where available.
+- Transportation estimate.
+- Estimated net revenue.
+
+### Market trend chart
+
+Build interactive charts using Chart.js.
+
+Display:
+- Historical modal prices.
+- Price movement.
+- Rising trend.
+- Stable trend.
+- Falling trend.
+
+Only show actual historical records.
+
+Do not generate artificial price history.
+
+If historical records are insufficient, explain that there is not enough information to calculate a reliable trend.
+
+### Selling-window intelligence
+
+Provide a selling decision support section.
+
+Consider:
+- Current available market prices.
+- Historical price movements when available.
+- Weather conditions.
+- Crop perishability.
+- Storage expenses.
+- Transportation expenses.
+
+Provide a recommendation with clear uncertainty.
+
+Never promise that prices will rise or fall.
+
+---
+
+# 9. MODULE THREE — SMART NET PROFIT CALCULATOR
+
+Create a dedicated agricultural selling calculator.
+
+Allow the farmer to enter:
+
+- Crop name.
+- Quantity in quintals.
+- Expected selling price.
+- Transportation cost.
+- Loading and unloading expenses.
+- Packaging cost.
+- Other expenses.
+
+Calculate:
+
+Gross revenue = Quantity × Selling price.
+
+Total expenses = Sum of all expenses.
+
+Estimated net revenue = Gross revenue − Total expenses.
+
+### Comparison functionality
+
+Allow comparison of two or more markets.
+
+For example:
+
+Market A:
+- Selling price: ₹2,500/quintal.
+- Transportation: ₹1,000.
+
+Market B:
+- Selling price: ₹2,400/quintal.
+- Transportation: ₹300.
+
+Use the farmer's entered quantity to calculate which option offers the higher estimated net revenue.
+
+Display:
+
+- Gross revenue.
+- Total expenses.
+- Net revenue.
+- Difference between markets.
+- Best estimated financial option.
+
+Clearly label transportation expenses and all other user-entered assumptions.
+
+---
+
+# 10. MODULE FOUR — HYPER-LOCAL WEATHER INTELLIGENCE
+
+Use Open-Meteo as the primary weather provider.
+
+Website:
+https://open-meteo.com/
+
+### Location selection
+
+Support:
+
+- Village.
+- District.
+- PIN code using a suitable geocoding service.
+- Latitude and longitude.
+- Browser location permission.
+
+Allow manual location selection if permission is denied.
+
+### Current weather
+
+Display:
+
+- Temperature.
+- Relative humidity.
+- Rainfall.
+- Rain probability.
+- Wind speed.
+- Weather condition.
+
+### Seven-day forecast
+
+Create an attractive weather forecast interface.
+
+Display:
+- Date.
+- Weather icon.
+- Minimum temperature.
+- Maximum temperature.
+- Rain probability.
+- Expected precipitation.
+
+### Agricultural interpretation
+
+Convert raw weather information into practical farming insights.
+
+Examples:
+
+"Rain is expected. Review your harvesting schedule."
+
+"High humidity may increase storage risks. Ensure proper ventilation."
+
+"Strong winds are expected. Review crop protection arrangements where relevant."
+
+### Crop spoilage risk
+
+Create a configurable rule-based assessment system.
+
+Inputs:
+- Crop type.
+- Temperature.
+- Humidity.
+- Rainfall.
+- Storage conditions if available.
+
+Risk categories:
+
+- Low.
+- Moderate.
+- High.
+
+Display the reason behind each risk assessment.
+
+Do not claim that the model predicts actual spoilage with certainty.
+
+### Weather alerts
+
+Create notifications for relevant upcoming weather conditions.
+
+Display:
+- Alert type.
+- Severity.
+- Expected date.
+- Reason.
+- Recommended action.
+
+---
+
+# 11. MODULE FIVE — CROP INTELLIGENCE
+
+Create a dedicated crop management section.
+
+This feature should help farmers organize and understand their crops.
+
+### Crop selection
+
+Allow farmers to add crops they cultivate.
+
+Store:
+- Crop name.
+- Crop variety where provided.
+- Sowing date.
+- Expected harvest date.
+- Cultivated area.
+- Location.
+- Crop stage.
+
+### Crop dashboard
+
+Display:
+- Active crops.
+- Crop stages.
+- Expected harvest dates.
+- Weather exposure.
+- Relevant market prices.
+- Potential weather alerts.
+
+### Crop-specific intelligence
+
+Allow the farmer to select a crop and ask questions about it.
+
+Examples:
+
+- What should I monitor during this crop stage?
+- What weather conditions should I watch?
+- What is the current mandi price?
+- When should I start planning harvesting?
+
+Use reliable agricultural information sources where available.
+
+Avoid making unsupported pesticide, fertilizer, dosage, or disease-treatment recommendations.
+
+### Harvest planning
+
+Build a simple harvest planner.
+
+Allow farmers to:
+- Add expected harvest dates.
+- Set reminders.
+- View weather forecasts around harvest dates.
+- Review available market information.
+
+---
+
+# 12. MODULE SIX — PEER-TO-PEER EQUIPMENT & STORAGE MARKETPLACE
+
+Build a fully functional agricultural rental marketplace.
+
+The objective is to connect farmers who need equipment with nearby equipment owners.
+
+### Equipment categories
+
+- Tractors.
+- Power tillers.
+- Harvesters.
+- Sprayers.
+- Seed drills.
+- Rotavators.
+- Irrigation equipment.
+- Other agricultural equipment.
+
+### Storage categories
+
+- Cold storage.
+- Grain storage.
+- Warehouse space.
+- Temporary crop storage.
+
+### Marketplace homepage
+
+Display:
+- Featured listings.
+- Nearby equipment.
+- Recently added listings.
+- Available storage.
+- Category filters.
+
+### Create listing
+
+Authenticated users should be able to create listings.
+
+Fields:
+- Listing title.
+- Category.
+- Description.
+- Equipment image.
+- Rental price.
+- Pricing unit.
+- Village.
+- District.
+- Availability.
+- Owner contact information.
+
+Support pricing per hour, day, or other appropriate rental unit.
+
+### Search and filters
+
+Allow filtering by:
+- Equipment category.
+- Location.
+- Price.
+- Availability.
+- Distance when coordinates are available.
+
+### Listing details
+
+Show:
+- Images.
+- Description.
+- Rental price.
+- Owner information.
+- Location.
+- Availability.
+- Booking button.
+
+### Booking system
+
+Implement real booking requests.
+
+Booking statuses:
+- Pending.
+- Accepted.
+- Rejected.
+- Cancelled.
+- Completed.
+
+The listing owner should be able to accept or reject requests.
+
+The farmer should be able to view booking status.
+
+Do not show a booking as confirmed before the owner accepts it.
+
+### My listings
+
+Allow owners to:
+- Add listings.
+- Edit listings.
+- Delete listings.
+- Manage availability.
+- View incoming requests.
+- Manage bookings.
+
+Use appropriate access control.
+
+---
+
+# 13. MODULE SEVEN — AGRICULTURAL MAP
+
+Create an interactive map using Leaflet and OpenStreetMap.
+
+Display available:
+
+- Nearby APMC markets.
+- Equipment rental listings.
+- Storage facilities.
+- Selected farmer location.
+
+Allow users to switch between:
+- Market map.
+- Equipment map.
+- Storage map.
+
+When a marker is selected, show:
+- Name.
+- Location.
+- Available information.
+- Price where available.
+- Details link.
+
+Use actual location coordinates from reliable records.
+
+Never fabricate map locations.
+
+---
+
+# 14. MODULE EIGHT — NOTIFICATIONS AND ALERT CENTER
+
+Create a centralized notification page.
+
+Include:
+
+- Weather alerts.
+- Harvest reminders.
+- Price-related notifications.
+- Booking updates.
+- Equipment availability updates.
+- AI advisor updates.
+
+Provide:
+- Read/unread status.
+- Dismiss action.
+- Alert details.
+- Relevant page navigation.
+
+Use in-app notifications initially.
+
+Make email, SMS, or push notifications optional future integrations.
+
+Do not claim notifications were delivered externally unless the integration actually succeeded.
+
+---
+
+# 15. MODULE NINE — MY FARM
+
+Create a personal farmer workspace.
+
+Display:
+
+- Farmer profile.
+- Village and district.
+- Registered crops.
+- Farm area.
+- Crop calendar.
+- Upcoming harvests.
+- Saved mandi markets.
+- Rental bookings.
+- Recent agricultural activity.
+
+Allow farmers to manage their agricultural information.
+
+Keep the interface simple and intuitive.
+
+---
+
+# 16. ADMINISTRATION PANEL
+
+Create a protected admin dashboard.
+
+Only authorized administrators should have access.
+
+Admin functionality:
+
+- View registered users.
+- View equipment listings.
+- Moderate inappropriate listings.
+- View booking activity.
+- Monitor external API status.
+- Review application errors.
+- View data freshness.
+- Manage crop categories.
+- Manage market data configuration.
+- Monitor AI usage.
+
+Do not expose administrative functions to ordinary farmer accounts.
+
+---
+
+# 17. DATABASE ARCHITECTURE
+
+Create a relational database with appropriate relationships.
+
+Required tables:
+
+1. Users.
+2. Crops.
+3. FarmerCrops.
+4. MandiPrices.
+5. Markets.
+6. WeatherRecords.
+7. EquipmentListings.
+8. StorageListings.
+9. Bookings.
+10. AdvisorHistory.
+11. Alerts.
+12. HarvestReminders.
+13. SavedMarkets.
+14. Notifications.
+15. AdminUsers or an appropriate role-based user structure.
+
+Use:
+- Primary keys.
+- Foreign keys.
+- Appropriate indexes.
+- Timestamps.
+- Data validation.
+- Secure password hashes.
+
+Ensure that users cannot modify or delete another user's private records.
+
+---
+
+# 18. API AND BACKEND REQUIREMENTS
+
+Create organized REST API endpoints.
+
+Authentication:
+- Register.
+- Login.
+- Logout.
+- Get current user.
+
+Farmer:
+- Get profile.
+- Update profile.
+- Manage crops.
+
+AI advisor:
+- Submit question.
+- Get conversation history.
+- Get agricultural recommendations.
+
+Mandi:
+- Search prices.
+- Get markets.
+- Compare markets.
+- Get price trends.
+- Calculate profit.
+
+Weather:
+- Current conditions.
+- Seven-day forecast.
+- Agricultural alerts.
+- Crop risk assessment.
+
+Equipment:
+- Create listing.
+- Search listings.
+- Get listing details.
+- Update listing.
+- Delete listing.
+
+Bookings:
+- Create request.
+- View requests.
+- Accept request.
+- Reject request.
+- Cancel request.
+- Update completion status.
+
+Notifications:
+- Get alerts.
+- Mark as read.
+- Dismiss notifications.
+
+Admin:
+- User management.
+- Listing moderation.
+- API health.
+- Data monitoring.
+
+Implement:
+- Proper validation.
+- Error handling.
+- Authentication.
+- Authorization.
+- Secure file uploads.
+- Rate limiting.
+- API logging.
+- Pagination for large datasets.
+
+---
+
+# 19. EXTERNAL API INTEGRATION
+
+Implement external data services using modular service functions.
+
+### Open-Meteo
+
+Retrieve current and forecast weather.
+
+Use geocoding to translate selected locations into coordinates.
+
+Cache responses appropriately.
+
+### Agmarknet and data.gov.in
+
+Investigate accessible official datasets and their actual API requirements.
+
+Support API keys through environment variables.
+
+Normalize source records without losing original units or dates.
+
+If live market data is inaccessible:
+- Show a clear unavailable-data state.
+- Show the last successful update if cached data exists.
+- Offer manually labelled demonstration data only when necessary.
+
+Never invent real-time prices.
+
+### Gemini
+
+Use Gemini for agricultural conversational intelligence.
+
+Send relevant structured context such as:
+
+- Farmer's question.
+- Selected language.
+- Crop information.
+- Location.
+- Weather data.
+- Market data.
+
+Do not let the AI invent missing information.
+
+Implement a rule-based fallback for basic calculations and weather interpretation.
+
+---
+
+# 20. RELIABILITY, SECURITY AND DATA TRANSPARENCY
+
+This section is mandatory.
+
+Implement:
+
+1. Secure password hashing.
+2. Secure authentication.
+3. Server-side authorization.
+4. Input validation.
+5. Protected API credentials.
+6. File upload validation.
+7. SQL injection prevention.
+8. Rate limiting.
+9. Error logging.
+10. API timeout handling.
+11. External API retry logic.
+12. Database backups where supported.
+13. Data source attribution.
+14. Data freshness indicators.
+
+### Data integrity rules
+
+Every market price must contain:
+- Source.
+- Market.
+- Commodity.
+- Arrival date.
+- Fetch timestamp.
+
+Every weather record must contain:
+- Location.
+- Forecast date.
+- Retrieval timestamp.
+
+Every AI recommendation should indicate whether it uses:
+- Live information.
+- Cached information.
+- User-provided information.
+- General agricultural guidance.
+
+Never represent sample data as real market information.
+
+---
+
+# 21. MOBILE RESPONSIVENESS AND OFFLINE SUPPORT
+
+The application must work exceptionally well on ordinary Android smartphones.
+
+Implement:
+
+- Responsive layouts.
+- Mobile-friendly forms.
+- Large microphone button.
+- Bottom navigation.
+- Optimized images.
+- Lightweight JavaScript.
+- Loading skeletons.
+- Error messages.
+- Offline-friendly application shell.
+
+Consider Progressive Web App functionality.
+
+Implement a service worker where supported.
+
+Cache:
+- Static application assets.
+- Previously viewed non-sensitive information.
+
+Do not claim that live market prices or weather forecasts are available without an internet connection.
+
+---
+
+# 22. REQUIRED APPLICATION PAGES
+
+Build all of these pages:
+
+1. Landing page.
+2. Registration.
+3. Login.
+4. Farmer dashboard.
+5. AI Krishi Advisor.
+6. Mandi intelligence.
+7. Market comparison.
+8. Net-profit calculator.
+9. Weather intelligence.
+10. Crop intelligence.
+11. Crop details.
+12. Harvest planner.
+13. Equipment marketplace.
+14. Equipment listing details.
+15. Create equipment listing.
+16. Storage marketplace.
+17. Booking management.
+18. Agricultural map.
+19. Notifications.
+20. My Farm.
+21. Farmer profile.
+22. Admin dashboard.
+
+Every page must have consistent styling and functional navigation.
+
+---
+
+# 23. TESTING AND QUALITY ASSURANCE
+
+Test the complete application.
+
+At minimum, verify:
+
+- Registration and login.
+- Profile management.
+- Language selection.
+- Weather retrieval.
+- Mandi price retrieval.
+- Market comparisons.
+- Historical trends.
+- Profit calculations.
+- AI question submission.
+- Voice input.
+- Speech output.
+- Kannada language support.
+- Hindi language support.
+- Weather risk calculations.
+- Crop management.
+- Equipment listing creation.
+- Equipment discovery.
+- Booking requests.
+- Booking acceptance and rejection.
+- Notification management.
+- Mobile responsiveness.
+- External API failure handling.
+- Authentication and authorization.
+
+Fix errors before marking a feature complete.
+
+Do not claim that a feature works simply because its interface has been generated.
+
+---
+
+# 24. FINAL DESIGN EXPECTATIONS
+
+The finished application must have:
+
+- A premium professional dashboard.
+- Consistent branding.
+- Beautiful data visualizations.
+- Functional charts.
+- Responsive tables.
+- Interactive market comparison.
+- Attractive weather cards.
+- A polished conversational AI interface.
+- A large, prominent microphone interaction.
+- A practical agricultural marketplace.
+- An interactive location map.
+- Smooth navigation.
+- Clear error and loading states.
+
+Avoid making the dashboard excessively crowded.
+
+Use progressive disclosure: show the most important information first and place advanced details inside dedicated pages.
+
+---
+
+# 25. DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Build the application in the following order.
+
+PHASE 1: Design system, landing page, navigation, authentication, database and dashboard.
+
+PHASE 2: Weather integration, mandi integration, price comparisons and profit calculator.
+
+PHASE 3: AI agricultural advisor and multilingual voice interaction.
+
+PHASE 4: Crop intelligence, crop management and harvest planning.
+
+PHASE 5: Equipment marketplace, storage marketplace and booking management.
+
+PHASE 6: Maps, notifications and administration.
+
+PHASE 7: Testing, security, mobile optimization and deployment.
+
+At the end of every phase:
+
+- Verify the application runs.
+- Test implemented features.
+- Fix broken interactions.
+- Preserve existing working functionality.
+- Explain what has been completed.
+- Continue with the next phase.
+
+Do not repeatedly redesign working pages when adding new features.
+
+Maintain a consistent architecture and design system.
+
+If you reach a generation or token limit, continue from the last completed phase without rebuilding the project from scratch.
+
+---
+
+# 26. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+1. Farmers can register and access their accounts.
+2. Farmers can select Kannada, Hindi or English.
+3. Farmers can access a functional dashboard.
+4. Farmers can ask questions through text.
+5. Supported browsers can capture voice questions.
+6. The AI can respond using available agricultural context.
+7. AI responses can be read aloud where supported.
+8. Farmers can retrieve actual available mandi prices.
+9. Farmers can compare markets.
+10. Farmers can calculate estimated net revenue.
+11. Farmers can view local weather forecasts.
+12. Farmers can view understandable agricultural weather alerts.
+13. Farmers can manage their crops.
+14. Farmers can plan expected harvesting dates.
+15. Farmers can publish equipment listings.
+16. Farmers can discover nearby equipment.
+17. Farmers can publish and discover storage listings.
+18. Farmers can submit and manage booking requests.
+19. Farmers can view relevant locations on a map.
+20. Farmers can access their alerts and notifications.
+21. Administrators can manage the application.
+22. The application handles unavailable external services properly.
+23. The website is responsive and usable on mobile.
+24. The project has complete setup and deployment documentation.
+
+---
+
+# 27. MOST IMPORTANT FINAL INSTRUCTION
+
+Do not build this as a collection of disconnected features.
+
+All modules must communicate with one another.
+
+For example:
+
+A farmer asks whether to harvest tomatoes.
+
+The system should connect the question to:
+
+- The farmer's selected location.
+- The farmer's crop information.
+- The local weather forecast.
+- Available tomato mandi prices.
+- Historical market observations, if available.
+- Transportation costs, if provided.
+- Storage considerations, if relevant.
+
+Then it should produce a practical, understandable recommendation in the farmer's preferred language.
+
+The same information should be available through the appropriate dashboard and detailed pages.
+
+**The ultimate objective is to create a genuine agricultural decision-support platform that helps Indian farmers make better decisions using real data, AI intelligence, and simple voice interaction.**
+
+Build the complete application, not merely a demonstration of what the application could look like.
+
+Start implementing the project now. Make sensible technical decisions, create the actual files and database, connect the services, and test the working application feature by feature.
